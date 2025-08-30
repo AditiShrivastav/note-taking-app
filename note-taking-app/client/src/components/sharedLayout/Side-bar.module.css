@@ -1,0 +1,86 @@
+.sidebarHeaderContainer {
+  padding: 1rem;
+  display: flex;    
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.sidebarHeader {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 25px;
+line-height: 100%;
+letter-spacing: 2%;
+margin-top: 22px;
+}
+.addButton {
+ position: absolute;
+  border: none;
+  cursor: pointer;
+  background-color: #16008B;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  bottom: 10px;
+  right: 15px;
+  padding: 20px;
+}
+
+.addIcon {
+  width: 20px;
+  height: 20px;
+
+}
+.listContainer {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0 0;
+  width: 100%;
+  height: 80vh;
+  overflow-y: auto;
+}
+
+.listItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-decoration: none;
+}
+
+.listItem:hover {
+  background: #f0f4fa;
+  text-decoration: none;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  color: #1a237e;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+}
+
+.listName {
+  font-size: 1rem;
+  color: #222;
+
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 2%;
+
+}

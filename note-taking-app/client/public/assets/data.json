@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1",
+        "noteName": "Work Tasks",
+        "avatarColor": "#4A90E2",
+        "tasks": [
+            {
+                "task": "Finish project report",
+                "timestamp": "2024-06-10T09:30:00Z"
+            },
+            {
+                "task": "Email client feedback",
+                "timestamp": "2024-06-10T11:00:00Z"
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "noteName": "Personal Errands",
+        "avatarColor": "#F5A623",
+        "tasks": [
+            {
+                "task": "Buy groceries",
+                "timestamp": "2024-06-10T15:00:00Z"
+            },
+            {
+                "task": "Call plumber",
+                "timestamp": "2024-06-10T17:30:00Z"
+            }
+        ]
+    }
+]
